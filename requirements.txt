@@ -1,0 +1,15 @@
+pandas
+numpy
+scikit-learn
+xgboost
+yfinance
+requests
+python-binance
+alpaca-trade-api
+ta
+statsmodels
+plotly
+streamlit
+schedule
+SQLAlchemy
+python-dotenv
